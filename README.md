@@ -328,3 +328,13 @@ As wordlists usadas neste laboratório são propositalmente simples, refletindo 
 Projeto desenvolvido como parte do desafio de código da **Digital Innovation One (DIO)**, trilha de Cibersegurança.
 
 Sinta-se à vontade para abrir *issues* ou sugerir melhorias neste repositório — feedback é sempre bem-vindo! 🚀
+
+<!-- portfolio-links -->
+---
+
+### 🔗 Faz parte do meu portfólio
+Trilha **Segurança** em [odilonluccas.github.io](https://odilonluccas.github.io/#p-bruteforce), onde mostro como meus projetos se conectam.
+**Projetos relacionados:** [Ransomware e keylogger](https://github.com/OdilonLuccas/simulacao-malware-ransomware-keylogger) · [Agente AppSec](https://github.com/OdilonLuccas/dio_final_projeto)
+**Em desenvolvimento (privado):** Home lab (TCC)
+
+[Portfólio](https://odilonluccas.github.io) · [LinkedIn](https://www.linkedin.com/in/odilonluccas) · [GitHub](https://github.com/OdilonLuccas)
