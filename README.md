@@ -335,7 +335,7 @@ Sinta-se à vontade para abrir *issues* ou sugerir melhorias neste repositório 
 ### 🔗 Faz parte do meu portfólio
 Trilha **Segurança** em [odilonluccas.github.io](https://odilonluccas.github.io/#p-bruteforce), onde mostro como meus projetos se conectam.
 
-**Projetos relacionados:** [Ransomware e keylogger](https://github.com/OdilonLuccas/simulacao-malware-ransomware-keylogger) · [Agente AppSec](https://github.com/OdilonLuccas/dio_final_projeto)
+**Projetos relacionados:** [Ransomware e keylogger](https://github.com/OdilonLuccas/simulacao-malware-ransomware-keylogger) · [GuardAI (AppSec)](https://github.com/OdilonLuccas/guardai-agente-appsec)
 
 **Em desenvolvimento (privado):** Home lab (TCC)
 
